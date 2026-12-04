@@ -20,7 +20,7 @@ services:
   db:
     # Pinned tag@digest to the multi-arch index digest; Dependabot's
     # docker ecosystem bumps it.
-    image: dhi.io/postgres:18@sha256:a807e832c1fc9ded731956abcb53dc98ed003fd82e27275eaef8dcf52fb90236
+    image: dhi.io/postgres:19@sha256:4ea94de574c17f0372722806c949757050fbb1cd7648410fe45d6bba275cc00e
     container_name: lcm-db
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-lcm}
